@@ -479,11 +479,11 @@ V5.x        Wittgenstein          维特根斯坦
   |     |- [New] Add support for "exception object" display in "CellSegmentor"
   |     |- [New] Add regproj file icon support by registry on Windows platform
   |     |- [New] TODO: add "recently project" and "project list" for continue process more easily
-  |     |- [New] TODO: add "data protection" to encrypt/decrypt sensitivity data
   |     |- [New] TODO: enable different cache policy
   |     |- [Adjust] add the style support for new project dialog and image importer
   |     |- [Adjust] update CellSegmentor for easy segmentation
   |     |- [Adjust] TODO: modify the operation manager memory view by meaning
+  |     |- [Adjust] TODO: move "TaskNet" and "ProjectManager" from "ResourceManager" to "Register" left sidebar
   |     |- [Fix Bugs] fix the bug if user open an empty project
   |     |- [Fix Bugs] fix the bug that user loads project but registration option error
   |     |- [Fix Bugs] fix load project without project configuration
@@ -492,13 +492,13 @@ V5.x        Wittgenstein          维特根斯坦
   |     |- [Fix Bugs] fix the TCREG bug when it is initializing
   |     |- [Fix Bugs] TODO: fix the bug if user active "segment" node but display option is disable
   |     |- [Fix Bugs] TODO: fix the bug if view as "red & green" and open the "B&C Adjust" subapp
+  |     |- [Note] Only figure supports 'Drag and Drop File' function
+  |- V5.2.0     2026/02/28
+  |     |- [New] TODO: add "data protection" to encrypt/decrypt sensitivity data
+  |     |- [New] TODO: add "CellSegmentor" document for a standard pipeline
   |     |- [Fix Bugs] TODO: fix the bug that some project opening time may be very slow
   |     |- [Fix Bugs] TODO: fix the bug that segmentation may keep the previous algorithm on next segmentation
   |     |- [Fix Bugs] TODO: fix the bug that python/multi-threads crash on laptop(Intel + Nvidia 3/40_0)
   |     |- [Fix Bugs] TODO: fix the bug if there is no enough memory, abnormal exit instead of throw error on laptop
-  |     |- [Note] Only figure supports 'Drag and Drop File' function
-  |- V5.1.5     2026/
-  |
-  |
   #
 
