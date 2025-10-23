@@ -484,6 +484,7 @@ V5.x        Wittgenstein          维特根斯坦
   |     |- [Adjust] update CellSegmentor for easy segmentation
   |     |- [Adjust] TODO: modify the operation manager memory view by meaning
   |     |- [Adjust] TODO: move "TaskNet" and "ProjectManager" from "ResourceManager" to "Register" left sidebar
+  |     |- [Adjust] remove some warning message
   |     |- [Fix Bugs] fix the bug if user open an empty project
   |     |- [Fix Bugs] fix the bug that user loads project but registration option error
   |     |- [Fix Bugs] fix load project without project configuration
