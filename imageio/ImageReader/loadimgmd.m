@@ -43,6 +43,19 @@ if isequal(".h5", ext)
         cOrder);            % color channel order
 
     rt = str2double(h5read(file, '/Metadata/TimeStamp'));
+    if numel(rt) == images
+        % extract timestamp as first image time stamp
+        rt = rt(1:slices:images);
+        if any(diff(rt)<=0)
+            warning("loadimgmd:badTimeStamp", ...
+                "Some time stamps are not with ascend sequence.");
+            rt = 1:frames;
+        end
+    elseif numel(rt) == frames
+        % pass
+    else
+        error("loadimgmd:invalidTimeStamp", "Invalid time stamp format.");
+    end
 elseif ismember(lower(ext), [".ims", ".tif", ".nd2"])
     % bfmatlab (bioformats) takes over
     status = bfCheckJavaPath(1);
